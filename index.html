@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Firstname Lastname — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#" class="logo">MyPortfolio</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="resume.html">Resume</a></li>
+      </ul>
+      <button class="cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact</button>
+    </nav>
+    <div class="hero">
+      <h1>Hi, I'm Firstname Lastname</h1>
+      <p>Frontend developer — building accessible web experiences.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p>Write a short paragraph about yourself here. Mention skills, interests, and what you're looking for.</p>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="project">
+          <h3>Project One</h3>
+          <p>Short description. <a href="#">Live</a> · <a href="#">Code</a></p>
+        </article>
+        <article class="project">
+          <h3>Project Two</h3>
+          <p>Short description. <a href="#">Live</a> · <a href="#">Code</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Send me a message (this demo has no backend; copy the email below):</p>
+      <form id="contactForm" onsubmit="submitForm(event)">
+        <label>
+          <input type="text" id="name" placeholder="Your name" required>
+        </label>
+        <label>
+          <input type="email" id="email" placeholder="Your email" required>
+        </label>
+        <label>
+          <textarea id="message" placeholder="Message" required></textarea>
+        </label>
+        <button type="submit">Send</button>
+      </form>
+      <p class="muted">Email: <a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Firstname Lastname — Built with HTML, CSS, JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

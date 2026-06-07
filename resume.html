@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Firstname Lastname — Resume</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .resume {max-width:800px;margin:2rem auto;padding:1rem}
+    .meta{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+    .download{margin-top:1rem}
+  </style>
+</head>
+<body>
+  <main class="resume card">
+    <div class="meta">
+      <div>
+        <h1>Firstname Lastname</h1>
+        <p class="muted">Frontend Developer — you@example.com</p>
+      </div>
+      <div>
+        <button class="cta" onclick="window.print()">Download PDF</button>
+      </div>
+    </div>
+
+    <section>
+      <h2>Summary</h2>
+      <p>Concise professional summary — what you do and technologies you use.</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <p><strong>Company</strong> — Role (Year–Present)</p>
+      <ul>
+        <li>Achievement or responsibility</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Projects & Skills</h2>
+      <p>List technologies and short project mentions.</p>
+    </section>
+  </main>
+  <script>/* Small helper kept intentionally minimal */</script>
+</body>
+</html>
